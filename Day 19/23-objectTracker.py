@@ -8,7 +8,7 @@ roi = cv.selectROI("Tracking", frame, False)
 
 tracker.init(frame, roi)
 
-if not cap.isOpened:
+if not cap.isOpened():
     print("Error: Could not open the camera.")
     exit()
 
